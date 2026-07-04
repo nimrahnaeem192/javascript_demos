@@ -21,7 +21,9 @@ This repository contains three beginner-friendly JavaScript projects created to 
 
 ## Purpose
 
-These projects were built to strengthen my understanding of JavaScript fundamentals, including DOM manipulation, events, functions, arrays, and objects.
+## Purpose
+
+These projects were built to practice JavaScript fundamentals, including variables, functions, arrays, objects, DOM manipulation, events, and asynchronous programming using Promises (Fetch API).
 
 ## How to Run
 
