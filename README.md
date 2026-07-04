@@ -1,105 +1,34 @@
-# JS Project
+# JavaScript Mini Projects
 
-## Overview
+This repository contains three beginner-friendly JavaScript projects created to practice core JavaScript concepts.
 
-A brief description of your project.
+## Projects
 
-Example:
+### Counter App
+- Increase, decrease, and reset the counter.
 
-This project is a web application that helps users perform specific tasks through a simple and interactive interface.
+### Quiz App
+- Answer multiple-choice questions and view your final score.
 
-
-## Features
-
-- User-friendly interface
-- Responsive design
-- Fast performance
-- Easy to use
-
+### Todo App
+- Add, complete, and delete tasks.
 
 ## Technologies Used
 
 - HTML
 - CSS
 - JavaScript
-- Node.js (if applicable)
-- Express.js (if applicable)
-- Python (if applicable)
-- Flask/FastAPI (if applicable)
 
+## Purpose
 
-## Installation
+These projects were built to strengthen my understanding of JavaScript fundamentals, including DOM manipulation, events, functions, arrays, and objects.
 
-Clone the repository:
+## How to Run
 
-```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
-```
-
-Go to the project directory:
-
-```bash
-cd REPOSITORY
-```
-
-Install dependencies (if needed):
-
-```bash
-npm install
-```
-
-or
-
-```bash
-pip install -r requirements.txt
-```
-
-
-## Run the Project
-
-For Node.js:
-
-```bash
-npm start
-```
-
-For Python:
-
-```bash
-python app.py
-```
-
-or
-
-```bash
-uvicorn main:app --reload
-```
-
-
-## Project Structure
-
-```
-project/
-│
-├── src/
-├── public/
-├── assets/
-├── README.md
-├── package.json
-└── ...
-```
-
-
-## Future Improvements
-
-- Add authentication
-- Improve UI
-- Add more features
-- Optimize performance
-
+1. Clone or download this repository.
+2. Open the project folder you want to view.
+3. Open the `index.html` file in your browser.
 
 ## Author
 
-Your Name
-
-GitHub: https://github.com/USERNAME
+**Nimra**
