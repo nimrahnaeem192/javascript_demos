@@ -28,7 +28,3 @@ These projects were built to strengthen my understanding of JavaScript fundament
 1. Clone or download this repository.
 2. Open the project folder you want to view.
 3. Open the `index.html` file in your browser.
-
-## Author
-
-**Nimra**
