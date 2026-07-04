@@ -1,4 +1,4 @@
-# Project Name
+# JS Project
 
 ## Overview
 
@@ -8,7 +8,6 @@ Example:
 
 This project is a web application that helps users perform specific tasks through a simple and interactive interface.
 
----
 
 ## Features
 
@@ -17,7 +16,6 @@ This project is a web application that helps users perform specific tasks throug
 - Fast performance
 - Easy to use
 
----
 
 ## Technologies Used
 
@@ -29,7 +27,6 @@ This project is a web application that helps users perform specific tasks throug
 - Python (if applicable)
 - Flask/FastAPI (if applicable)
 
----
 
 ## Installation
 
@@ -57,7 +54,6 @@ or
 pip install -r requirements.txt
 ```
 
----
 
 ## Run the Project
 
@@ -79,7 +75,6 @@ or
 uvicorn main:app --reload
 ```
 
----
 
 ## Project Structure
 
@@ -94,7 +89,6 @@ project/
 └── ...
 ```
 
----
 
 ## Future Improvements
 
@@ -103,7 +97,6 @@ project/
 - Add more features
 - Optimize performance
 
----
 
 ## Author
 
